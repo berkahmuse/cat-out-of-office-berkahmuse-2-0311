@@ -1,8 +1,9 @@
 # Cat's Out-of-Office — the cat has promoted herself
 
-[![make.fun](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
-[![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/rank.svg?repo=berkahmuse/cat-out-of-office-berkahmuse-2-0311)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
-[![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/reward.svg?repo=berkahmuse/cat-out-of-office-berkahmuse-2-0311)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![make.fun · u-geanvitor1-cat-s-out-of-office-aa7fccc5](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/berkahmuse/cat-out-of-office-berkahmuse-2-0311/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/berkahmuse/cat-out-of-office-berkahmuse-2-0311/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+
 
 Entry for the make.fun bounty
 [Cat's Out-of-Office](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
