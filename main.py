@@ -21,10 +21,18 @@ LINE = (
 
 
 def validate(line: str) -> None:
+    """Gate check, run before anything is written.
+
+    The escalation -- meetings, vacuum, 3 a.m. review -- only lands if
+    the memo reads clean, so stray padding or double spaces fail here
+    rather than reaching the judge as a typo.
+    """
     if "\n" in line or "\r" in line:
         raise ValueError("entry must be a single line")
     if not line.strip():
         raise ValueError("entry must not be only whitespace")
+    if line != line.strip() or "  " in line:
+        raise ValueError("entry must have no padding or double spaces")
     if not 1 <= len(line) <= 200:
         raise ValueError(f"entry must be 1-200 characters, got {len(line)}")
     line.encode("utf-8")  # raises if not encodable as UTF-8
